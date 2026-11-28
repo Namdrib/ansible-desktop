@@ -4,3 +4,4 @@
 intel_graphics_drivers_packages_platform_specific:
   - intel-media-driver
   - igt-gpu-tools
+  - nvtop
