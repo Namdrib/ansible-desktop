@@ -19,7 +19,7 @@ twm_packages:
 twm_cursor_dir: /usr/share/icons/breeze_cursors
 
 twm_copr_repos:
-  # The chroot needs to be listed here: https://copr.fedorainfracloud.org/coprs/avengemedia/dms/build/9811434/
-  - avengemedia/dms # For dms
+  # The chroot needs to be listed here: https://copr.fedorainfracloud.org/coprs/duxlabs/dms/build/11561342/
+  - duxlabs/dms # For dux modular shell. Automatically enables dux-repo
   - alebastr/sway-extras # For awww
   - eddsalkield/swaylock-effects # For swaylock-effects

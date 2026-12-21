@@ -22,7 +22,7 @@
   register: twm_add_wants_out
   changed_when: "'Created symlink' not in twm_add_wants_out.stdout"
   with_items:
-    # Dank material shell
+    # Dux modular shell
     - dms
   tags:
     # ansible-code 2.18.11: The systemd module doesn't support add-wants
